@@ -115,13 +115,13 @@ if (typeof L !== 'undefined') {
       coords: [-0.175, -78.485], // Pega aquí las coordenadas exactas de Safaera Quito
       titulo: 'Nuestro primer beso',
       nota: 'Safaera Quito — El inicio de una chispa inolvidable.',
-      imagen: 'fotos/safaera.JPG'
+      imagen: 'fotos/safaera.jpg'
     },
     {
       coords: [-0.173, -78.478], // Pega aquí las coordenadas exactas de Motel Tantra
       titulo: 'Donde comenzó todo',
       nota: 'Motel Tantra — Donde nuestra historia dio un giro para siempre.',
-      imagen: 'fotos/tantra.JPG'
+      imagen: 'fotos/tantra.jpg'
     },
     {
       coords: [-0.197, -78.496], // Pega aquí las coordenadas exactas del Hospital Metropolitano
