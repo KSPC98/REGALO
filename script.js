@@ -112,19 +112,19 @@ if (typeof L !== 'undefined') {
   // MAPA 1: NUESTRA HISTORIA DE AMOR (Solo lugares de Quito)
   const historiaLugares = [
     {
-      coords: [-0.175, -78.485], // Pega aquí las coordenadas exactas de Safaera Quito
+      coords: [-0.17615693926042225, -78.49312054818643], // Pega aquí las coordenadas exactas de Safaera Quito
       titulo: 'Nuestro primer beso',
       nota: 'Safaera Quito — El inicio de una chispa inolvidable.',
       imagen: 'fotos/safaera.jpg'
     },
     {
-      coords: [-0.173, -78.478], // Pega aquí las coordenadas exactas de Motel Tantra
+      coords: [-0.10737412852796162, -78.47465515193888], // Pega aquí las coordenadas exactas de Motel Tantra
       titulo: 'Donde comenzó todo',
       nota: 'Motel Tantra — Donde nuestra historia dio un giro para siempre.',
       imagen: 'fotos/tantra.jpg'
     },
     {
-      coords: [-0.197, -78.496], // Pega aquí las coordenadas exactas del Hospital Metropolitano
+      coords: [-0.1851556242174972, -78.50384058866265], // Pega aquí las coordenadas exactas del Hospital Metropolitano
       titulo: 'Donde nació nuestro hijo',
       nota: 'Hospital Metropolitano — El día que agrandamos nuestra familia.',
       imagen: 'fotos/hospital.JPG'
